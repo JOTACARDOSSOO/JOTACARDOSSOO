@@ -1,4 +1,4 @@
-![João Pedro De Miranda Cardoso — Desenvolvedor Front-End, Criador do Nilo](assets/banner.jpg)
+<img src="assets/banner.jpg" alt="João Pedro De Miranda Cardoso — Desenvolvedor Front-End, Criador do Nilo" width="100%">
 
 # Olá! Eu sou o João Pedro 👋
 
